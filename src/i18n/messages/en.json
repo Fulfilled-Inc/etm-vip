@@ -1,0 +1,47 @@
+{
+  "common": {
+    "siteName": "ETM VIP",
+    "home": "Home",
+    "blog": "Blog",
+    "guide": "Guide",
+    "allPosts": "All Posts",
+    "more": "More",
+    "contactUs": "Contact Us",
+    "viewCount": "views",
+    "readMore": "Read More",
+    "publishedAt": "Published",
+    "author": "Author",
+    "backToList": "Back to list",
+    "noPostsYet": "No posts published yet."
+  },
+  "nav": {
+    "home": "Home",
+    "cities": "Cities",
+    "blog": "Blog",
+    "guide": "Guide"
+  },
+  "home": {
+    "heroTitle": "Premium VIP Tour Service",
+    "heroSubtitle": "Experience the perfect trip with\ncustomized itineraries and top-tier service",
+    "heroCTA": "Contact Us Now",
+    "aboutTitle": "About Our Service",
+    "aboutDescription": "We provide premium customized tour services for VIP clients. Our professional consultants design 100% tailored itineraries based on your preferences and budget, covering every aspect of your journey — from airport pickup to accommodation, guides, and diverse tour experiences.",
+    "categoriesTitle": "Service Categories",
+    "citiesTitle": "Choose Your City",
+    "recentPostsTitle": "Recent Posts",
+    "bookingTitle": "How to Book?",
+    "bookingDescription": "Contact us via KakaoTalk or Telegram below for a quote and consultation. Best price guaranteed!",
+    "faqTitle": "Frequently Asked Questions"
+  },
+  "city": {
+    "tourIn": "Tour in {city}",
+    "description": "Discover our premium VIP tour services in {city}."
+  },
+  "footer": {
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "website": "Website",
+    "copyright": "© {year} ETM VIP. All rights reserved."
+  }
+}

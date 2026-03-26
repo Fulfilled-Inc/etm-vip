@@ -1,0 +1,47 @@
+{
+  "common": {
+    "siteName": "ETM VIP",
+    "home": "홈",
+    "blog": "블로그",
+    "guide": "가이드",
+    "allPosts": "전체보기",
+    "more": "더보기",
+    "contactUs": "상담하기",
+    "viewCount": "조회",
+    "readMore": "자세히 보기",
+    "publishedAt": "게시일",
+    "author": "작성자",
+    "backToList": "목록으로",
+    "noPostsYet": "아직 게시된 글이 없습니다."
+  },
+  "nav": {
+    "home": "홈",
+    "cities": "도시",
+    "blog": "블로그",
+    "guide": "가이드"
+  },
+  "home": {
+    "heroTitle": "프리미엄 VIP 투어 서비스",
+    "heroSubtitle": "맞춤형 일정과 최고급 서비스로\n완벽한 여행을 경험하세요",
+    "heroCTA": "지금 상담하기",
+    "aboutTitle": "서비스 소개",
+    "aboutDescription": "VIP 고객을 위한 프리미엄 맞춤형 투어 서비스입니다. 전문 컨설턴트가 여행자의 취향과 예산에 맞춰 100% 맞춤 일정을 설계하며, 공항 픽업부터 숙소, 가이드, 다양한 투어 체험까지 여행의 모든 요소를 케어합니다.",
+    "categoriesTitle": "서비스 카테고리",
+    "citiesTitle": "도시 선택",
+    "recentPostsTitle": "최근 게시글",
+    "bookingTitle": "어떻게 예약하나요?",
+    "bookingDescription": "아래 카카오톡 또는 텔레그램으로 연락주시면, 견적과 상담을 도와드립니다. 최저가 보장!",
+    "faqTitle": "자주 묻는 질문"
+  },
+  "city": {
+    "tourIn": "{city} 투어",
+    "description": "{city}에서 제공하는 프리미엄 VIP 투어 서비스를 만나보세요."
+  },
+  "footer": {
+    "address": "주소",
+    "phone": "전화",
+    "email": "이메일",
+    "website": "웹사이트",
+    "copyright": "© {year} ETM VIP. All rights reserved."
+  }
+}
